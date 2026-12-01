@@ -1,0 +1,2 @@
+method,topic_count,topic_diversity,mean_topic_uniqueness,mean_npmi,mean_tfidf_coherence,coherence_terms_per_topic,documents_used_for_coherence,documents_without_tokens_excluded_from_coherence
+bertopic,27,0.9407407407407408,0.9407407407407408,0.6203338523203833,-14.577814441120186,5,1857,2
