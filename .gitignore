@@ -1,4 +1,5 @@
 # Ambientes Virtuais
+.venv/
 .venv-metrics/
 venv/
 env/
